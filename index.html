@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luca Mendes - Currículo</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.3;
+      color: #000;
+      background: #f5f5f5;
+      font-size: 10.5pt;
+    }
+
+    .page {
+      max-width: 210mm;
+      margin: 0 auto;
+      background: #fff;
+      padding: 0.75in;
+      min-height: 297mm;
+      position: relative;
+      box-sizing: border-box;
+    }
+
+    /* Header */
+    .header {
+      
+      text-align: center;
+      padding: 20px 0px 8px 0px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 20pt;
+      font-weight: bold;
+      margin-bottom: 4px;
+      letter-spacing: 1px;
+    }
+
+    .contact {
+      text-align: center;
+      font-size: 9.5pt;
+      line-height: 1.4;
+      border-bottom: 1px solid #000;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+    }
+
+    .contact a {
+      color: #000;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    .separator {
+      margin: 0 4px;
+    }
+
+    /* Sections */
+    .section {
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: 11pt;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      border-bottom: 1px solid #000;
+      padding-bottom: 2px;
+      margin-bottom: 6px;
+    }
+
+    /* Entry row */
+    .entry {
+      margin-bottom: 10px;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 2px;
+    }
+
+    .entry-title {
+      font-size: 10.5pt;
+      font-weight: bold;
+    }
+
+    .languages {
+      font-size: 10.5pt;
+    }
+
+    .entry-date {
+      font-size: 9.5pt;
+      font-style: italic;
+      color: #333;
+      white-space: nowrap;
+      margin-left: 12px;
+    }
+
+    .entry-subtitle {
+      font-size: 10pt;
+      font-style: italic;
+      margin-bottom: 4px;
+    }
+
+    .entry-link {
+      font-size: 10pt;
+      font-style: italic;
+      color: #000;
+      text-decoration: none;
+    }
+
+    .entry-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Bullet points */
+    .bullets {
+      margin-left: 18px;
+      margin-top: 3px;
+      list-style: disc;
+      padding-left: 0;
+    }
+
+    .bullets li {
+      font-size: 10.5pt;
+      margin-bottom: 3px;
+      line-height: 1.35;
+    }
+
+    /* Skills */
+    .skills-line {
+      font-size: 10.5pt;
+      margin-bottom: 4px;
+      line-height: 1.5;
+    }
+
+    .skills-line strong {
+      font-weight: bold;
+    }
+
+    /* Print - Remove cabeçalho/rodapé do navegador */
+    @page {
+      margin: 0;
+      size: A4;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        margin: 0;
+        padding: 0;
+      }
+      .page {
+        padding: 0.75in;
+        margin: 0;
+        max-width: 100%;
+        page-break-after: always;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .page { padding: 24px 20px; }
+      .entry-header { flex-direction: column; }
+      .entry-date { margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- Header -->
+  <div class="header">
+    <h1>Luca Mendes</h1>
+    <h4>Engenheiro de Software</h4>
+  </div>
+  <div class="contact">
+    +55 (11) 989393107
+    <span class="separator">|</span>
+    <a href="mailto:luccadeandrade11@gmail.com">luccadeandrade11@gmail.com</a>
+    <span class="separator">|</span>
+    <a href="https://github.com/andreLucao">GitHub</a>
+    <span class="separator">|</span>
+    <a href="https://www.linkedin.com/in/luca-mendes/">LinkedIn</a>
+  </div>
+
+  <!-- Professional Summary -->
+  <div class="section">
+    <div class="section-title">Resumo Profissional</div>
+      <div class="summary">
+        <b>Engenheiro de Software Pleno Full-Stack e Fundador</b>, com <b>3+ anos de experiência</b> construindo <b>aplicações SaaS e sistemas baseados em IA</b>, do MVP à produção, com foco em produtos reais e impacto mensurável. Experiente em arquitetura e implementação de <b>pipelines de IA e RAG</b> (Retrieval-Augmented Generation), incluindo embeddings semânticos, busca vetorial, ingestão e chunking de documentos, integração com LLMs e análises orientadas a contexto e histórico. <br> <br> Experiência sólida em <b>TypeScript, React/Next.js, Node.js/Express, MongoDB e PostgreSQL</b>, com atuação forte em <b>arquitetura de sistemas, performance, escalabilidade e segurança</b>.
+      </div>
+  </div>
+
+  <!-- Technical Skills -->
+  <div class="section">
+    <h2 class="section-title">Competências Técnicas</h2>
+    <div class="skills-line"><strong>IA & Dados:</strong> RAG (Retrieval-Augmented Generation), Vector Databases (Qdrant), LLM Integration (GPT-4, Claude), Embeddings, Document Chunking, Semantic Search, Prompt Engineering</div>
+    <div class="skills-line"><strong>Linguagens & Frameworks:</strong> TypeScript, JavaScript, Node.js (Nest.js, Express.js), React Native, React, Next.js, Prisma ORM, tRPC</div>
+    <div class="skills-line"><strong>Dados & Infraestrutura:</strong> PostgreSQL, MongoDB, Redis, Kafka, GraphQL, REST APIs, WebSockets</div>
+    <div class="skills-line"><strong>Nuvem & DevOps:</strong> AWS (Lambda, ECS, S3), Docker, CI/CD (GitHub Actions, Vercel, Render)</div>
+    <div class="skills-line"><strong>Testes & Práticas:</strong> Jest, React Testing Library, Agile/Scrum, Technical Leadership, Microservices, Event-Driven Architecture</div>
+  </div>
+
+  <!-- Experiência -->
+  <div class="section">
+    <h2 class="section-title">Experiência</h2>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Fundador — Prismma.pro</span>
+        <span class="entry-date">Jun 2024 — Presente</span>
+      </div>
+      <div class="entry-subtitle"><a class="entry-link" href="https://prismma.pro">prismma.pro</a></div>
+      <ul class="bullets">
+        <li>Fundei uma <b>empresa de desenvolvimento de MVPs</b>, atendendo fundadores que buscam lançar produtos digitais com rapidez e baixo custo, gerando <b>R$300.000+ em receita</b></li>
+        <li>Conduzi <b>todo o ciclo de desenvolvimento</b> — desde discovery com o cliente até deploy em produção — garantindo <b>validação rápida com usuários reais</b></li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Lead Engineer — Tô de Bobeira</span>
+        <span class="entry-date">Out 2025</span>
+      </div>
+      <div class="entry-subtitle"><a class="entry-link" href="https://www.todebobeira.com/">todebobeira.com.br</a>
+      <a class="entry-link" href="https://apps.apple.com/br/app/to-de-bobeira/id6752404860 ">&nbsp;IOS</a>
+      <a class="entry-link" href="https://play.google.com/store/apps/details?id=com.lucamendes.todebobeira">&nbsp;ANDROID</a>
+    </div>
+      <ul class="bullets">
+        <li>Arquitetei e desenvolvi um <b>aplicativo mobile social (Expo/React Native)</b> focado em descoberta de pessoas e estabelecimentos, com <b>geolocalização em tempo real</b>, sistema de amigos e chat síncrono, otimizados para baixa latência e experiência mobile-first</li>
+        <li>Projetei e implementei um <b>portal web para estabelecimentos</b> utilizando <b>Next.js</b>, permitindo cadastro de restaurantes, criação de promoções e acesso a <b>analytics comportamentais</b> dos usuários para otimização de campanhas de anúncios</li>
+        <li>Desenvolvi um <b>backend event-driven em Node.js/Express</b>, com <b>PostgreSQL</b>, suportando comunicação em tempo real, ingestão de eventos de usuário e processamento assíncrono para escalabilidade e consistência de dados</li>
+        <li>Implementei <b>pipelines de eventos e métricas de uso</b>, viabilizando análise de comportamento, segmentação de usuários e <b>tomada de decisão orientada a dados</b> para estabelecimentos parceiros</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Lead Engineer — CatalisePsi</span>
+        <span class="entry-date">Set 2025</span>
+      </div>
+      <div class="entry-subtitle"><a class="entry-link" href="https://catalisepsi.com">catalisepsi.com</a></div>
+      <ul class="bullets">
+        <li>Arquitetei e coloquei em produção uma <b>plataforma de IA para psicologia clínica</b>, com <b>200+ usuários</b>, gerando resumos, análises e transcrições a partir de áudio bruto por meio de <b>pipelines baseados em LLMs</b></li>
+        <li>Projetei um <b>pipeline completo de IA</b> integrando <b>Speech-to-Text</b>, normalização de transcrições, <b>embeddings semânticos e RAG</b> para geração de resumos clínicos tipados e análises profundas de cada sessão, baseadas em contexto recuperado</li>
+        <li>Implementei um fluxo de <b>Human-in-the-Loop</b>, permitindo que profissionais validem, ajustem e aprovem análises geradas por IA, aumentando a <b>confiabilidade clínica</b>, reduzindo riscos e viabilizando evolução contínua do sistema</li>
+        <li>Desenvolvi <b>busca semântica e geração de insights longitudinais</b> sobre sessões históricas, viabilizando rastreamento de progresso e detecção de padrões, com limites rigorosos para evitar diagnósticos ou inferências indevidas</li>
+        <li>Construí a plataforma full-stack com <b>Next.js, Express.js (Modular Monolith) e MongoDB</b>, priorizando segurança, rastreabilidade e <b>uso responsável de IA</b></li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Fundador & Lead Engineer — Link-Pic</span>
+        <span class="entry-date">Jan 2025</span>
+      </div>
+      <div class="entry-subtitle"><a class="entry-link" href="https://link-pic.com">link-pic.com</a></div>
+      <ul class="bullets">
+        <li>Idealizou, arquitetou e lançou um <b>produto SaaS de geração de fotos profissionais</b> para LinkedIn usando IA, alcançando <b>R$15.000+ em receita</b>, do zero à produção em <b>2 dias</b>.</li>
+        <li>Desenvolveu a aplicação full-stack utilizando <b>Next.js e MongoDB</b>, integrando <b>APIs de IA generativa</b> para criação de imagens e <b>Stripe</b> para processamento de pagamentos.</li>
+        <li>Implementei um fluxo completo de <b>checkout, autenticação e entrega automatizada</b>, garantindo experiência end-to-end para o usuário e <b>alta taxa de conversão</b></li>
+        <li>Projetei o sistema com foco em <b>escala, simplicidade operacional e rapidez de iteração</b>, validando demanda de mercado e monetização com infraestrutura enxuta e eficiente</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Premiações 
+  <div class="section">
+    <h2 class="section-title">Premiações</h2>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Meta Hackathon — Finalista (4º lugar)</span>
+        <span class="entry-date">Nov 2024</span>
+      </div>
+      <ul class="bullets">
+        <li>Desenvolvi, em equipe, um site educacional sobre apostas e responsabilidade financeira no hackathon de IA patrocinado pela META</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Olimpíada Nacional de Astronomia — Medalha de Ouro</span>
+        <span class="entry-date">Nov 2019</span>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Olimpíada Nacional de Astronomia — Medalha de Prata</span>
+        <span class="entry-date">Nov 2018</span>
+      </div>
+    </div>
+  </div>
+  -->
+
+  <!-- Formação -->
+  <div class="section">
+    <h2 class="section-title">Formação</h2>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Unifesp — Bacharel em Ciência e Tecnologia</span>
+        <span class="entry-date">Fev 2023 — Nov 2026</span>
+      </div>
+        <div class="entry-header">
+          <span class="languages"><b>Idiomas:</b> Inglês (Fluente), Português (Nativo), Italiano (Intermediário)</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
